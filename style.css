@@ -1,0 +1,237 @@
+:root {
+  --pink-main: #e96d9d;
+  --pink-soft: #f9e4ec;
+  --pink-light: #fff3f7;
+  --text-dark: #2f2f35;
+  --shadow-soft: 0 10px 25px rgba(232, 109, 157, 0.12);
+  --shadow-hover: 0 14px 30px rgba(232, 109, 157, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-dark);
+  background: linear-gradient(180deg, #ffffff 0%, #fff9fb 100%);
+}
+
+.logo-text {
+  color: var(--pink-main);
+  font-size: 1.4rem;
+  letter-spacing: 0.4px;
+}
+
+.navbar .nav-link {
+  color: #4b4b55;
+  font-weight: 500;
+  transition: color 0.25s ease;
+}
+
+.navbar .nav-link:hover {
+  color: var(--pink-main);
+}
+
+.hero-section {
+  min-height: 78vh;
+  background:
+    linear-gradient(to right, rgba(255, 255, 255, 0.86), rgba(255, 255, 255, 0.35)),
+    url("https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1800&q=80")
+      center/cover no-repeat;
+}
+
+.hero-content {
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(3px);
+}
+
+.section-title {
+  font-weight: 700;
+  color: #3d3340;
+}
+
+.btn-pink {
+  background: linear-gradient(135deg, #f17cae, var(--pink-main));
+  border: none;
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.6rem 1.2rem;
+  transition: all 0.25s ease;
+  box-shadow: 0 8px 18px rgba(233, 109, 157, 0.25);
+  text-decoration: none;
+}
+
+.btn-pink:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+  color: #fff;
+}
+
+.slider-wrap {
+  overflow-x: auto;
+  border-radius: 20px;
+  background: #fff;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.slider-track {
+  display: flex;
+}
+
+.slide-item {
+  min-width: 100%;
+  position: relative;
+  scroll-snap-align: start;
+}
+
+.slide-item img {
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+  display: block;
+}
+
+.slide-caption {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  background: rgba(33, 33, 40, 0.4);
+  color: #fff;
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+}
+
+.shadow-soft {
+  box-shadow: var(--shadow-soft);
+}
+
+#products {
+  background: var(--pink-light);
+}
+
+.product-card {
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(40, 20, 35, 0.07);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+}
+
+.product-img {
+  height: 260px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #2f2f35;
+}
+
+.price {
+  font-weight: 700;
+  color: var(--pink-main);
+  font-size: 1rem;
+}
+
+footer {
+  background: #fff;
+  color: #6a6a75;
+  border-top: 1px solid #f2dce5;
+}
+
+@media (max-width: 992px) {
+  .hero-section {
+    min-height: 68vh;
+  }
+
+  .slide-item img {
+    height: 360px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-section {
+    min-height: 62vh;
+  }
+
+  .hero-content {
+    padding: 1.2rem !important;
+  }
+
+  .slide-item img {
+    height: 260px;
+  }
+
+  .card-title {
+    font-size: 1rem;
+  }
+}
+
+
+.contact-section {
+  background: linear-gradient(180deg, #fff8fb 0%, #ffffff 100%);
+}
+
+.contact-box,
+.contact-info-box {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid #f7dce8;
+}
+
+.contact-info-box {
+  background: linear-gradient(180deg, #fff4f8 0%, #ffffff 100%);
+}
+
+.contact-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffe4ef;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.contact-list strong {
+  color: #3e3440;
+}
+
+.contact-link {
+  color: var(--pink-main);
+  text-decoration: none;
+}
+
+.contact-link:hover {
+  text-decoration: underline;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #4a3f4a;
+}
+
+.form-control {
+  border-radius: 12px;
+  border: 1px solid #edd3df;
+  padding: 0.75rem 0.9rem;
+  box-shadow: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.form-control:focus {
+  border-color: var(--pink-main);
+  box-shadow: 0 0 0 0.2rem rgba(233, 109, 157, 0.15);
+}
