@@ -4,39 +4,33 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SeliBeauty - Premium Makeup</title>
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-  />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <nav class="site-nav">
+    <div class="container nav-inner">
+      <a class="logo-text" href="#">SeliBeauty</a>
 
-  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
-    <div class="container">
-      <a class="navbar-brand fw-bold logo-text" href="#">SeliBeauty</a>
-      <button class="navbar-toggler" type="button" disabled>
-        <span class="navbar-toggler-icon"></span>
+      <button class="nav-toggle" type="button" disabled aria-label="menu">
+        <span></span><span></span><span></span>
       </button>
 
-      <div class="d-none d-lg-block ms-auto">
-        <ul class="navbar-nav flex-row gap-3">
-          <li class="nav-item"><a class="nav-link" href="#hero">Ana səhifə</a></li>
-          <li class="nav-item"><a class="nav-link" href="#carousel">Kolleksiya</a></li>
-          <li class="nav-item"><a class="nav-link" href="#products">Məhsullar</a></li>
-          <li class="nav-item"><a class="nav-link" href="#footer">Əlaqə</a></li>
-        </ul>
-      </div>
+      <ul class="nav-links">
+        <li><a href="#hero">Ana səhifə</a></li>
+        <li><a href="#carousel">Kolleksiya</a></li>
+        <li><a href="#products">Məhsullar</a></li>
+        <li><a href="#footer">Əlaqə</a></li>
+      </ul>
     </div>
   </nav>
 
-  <section id="hero" class="hero-section d-flex align-items-center">
+  <section id="hero" class="hero-section">
     <div class="container">
-      <div class="row">
-        <div class="col-lg-7 col-md-9">
-          <div class="hero-content p-4 p-md-5">
-            <h1 class="display-5 fw-bold mb-3">Gözəlliyinizi Premium Toxunuşla Kəşf Edin</h1>
-            <p class="lead mb-4">
+      <div class="hero-grid">
+        <div class="hero-col">
+          <div class="hero-content">
+            <h1>Gözəlliyinizi Premium Toxunuşla Kəşf Edin</h1>
+            <p>
               Maybelline, MAC və L'Oréal kimi dünya markalarından seçilmiş makeup məhsulları.
             </p>
             <a href="#products" class="btn btn-pink btn-lg">İndi Alış-veriş Et</a>
@@ -46,7 +40,7 @@
     </div>
   </section>
 
-  <section id="carousel" class="py-5">
+  <section id="carousel" class="section section-py">
     <div class="container">
       <h2 class="section-title text-center mb-4">Trend Makeup Kolleksiyası</h2>
 
@@ -80,182 +74,180 @@
     </div>
   </section>
 
-  <section id="products" class="py-5">
+  <section id="products" class="section section-py">
     <div class="container">
       <h2 class="section-title text-center mb-5">Seçilmiş Məhsullar</h2>
 
-      <div class="row g-4">
-        <div class="col-12 col-sm-6 col-lg-4">
-          <div class="card product-card h-100 border-0">
-            <img src="sekkkil1.avif" class="card-img-top product-img" alt="Maybelline SuperStay">
-            <div class="card-body d-flex flex-column">
-              <h5 class="card-title">Maybelline SuperStay Foundation</h5>
-              <p class="card-text text-muted">24 saat qalıcı, mat bitişli və yüksək örtücülük verən tonal krem.</p>
-              <div class="mt-auto d-flex justify-content-between align-items-center">
+      <div class="products-grid">
+        <article class="product-col">
+          <div class="product-card">
+            <img src="sekkkil1.avif" class="product-img" alt="Maybelline SuperStay" />
+            <div class="product-body">
+              <h5>Maybelline SuperStay Foundation</h5>
+              <p>24 saat qalıcı, mat bitişli və yüksək örtücülük verən tonal krem.</p>
+              <div class="product-footer">
                 <span class="price">29.90 AZN</span>
                 <a href="#" class="btn btn-pink btn-sm">Səbətə əlavə et</a>
               </div>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="col-12 col-sm-6 col-lg-4">
-          <div class="card product-card h-100 border-0">
-            <img src="maclipgloss.webp" class="card-img-top product-img" alt="MAC Matte Lipstick">
-            <div class="card-body d-flex flex-column">
-              <h5 class="card-title">MAC Matte Lipstick</h5>
-              <p class="card-text text-muted">Dərin piqmentli, yumşaq teksturalı və uzunmüddətli mat pomada.</p>
-              <div class="mt-auto d-flex justify-content-between align-items-center">
+        <article class="product-col">
+          <div class="product-card">
+            <img src="maclipgloss.webp" class="product-img" alt="MAC Matte Lipstick" />
+            <div class="product-body">
+              <h5>MAC Matte Lipstick</h5>
+              <p>Dərin piqmentli, yumşaq teksturalı və uzunmüddətli mat pomada.</p>
+              <div class="product-footer">
                 <span class="price">45.00 AZN</span>
                 <a href="#" class="btn btn-pink btn-sm">Səbətə əlavə et</a>
               </div>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="col-12 col-sm-6 col-lg-4">
-          <div class="card product-card h-100 border-0">
-            <img src="loreal3.jpg" class="card-img-top product-img" alt="L'Oréal Lash Paradise">
-            <div class="card-body d-flex flex-column">
-              <h5 class="card-title">L'Oréal Lash Paradise Mascara</h5>
-              <p class="card-text text-muted">Həcm və uzunluq verən, topalaşmayan və kirpikləri dolğun göstərən tuş.</p>
-              <div class="mt-auto d-flex justify-content-between align-items-center">
+        <article class="product-col">
+          <div class="product-card">
+            <img src="loreal3.jpg" class="product-img" alt="L'Oréal Lash Paradise" />
+            <div class="product-body">
+              <h5>L'Oréal Lash Paradise Mascara</h5>
+              <p>Həcm və uzunluq verən, topalaşmayan və kirpikləri dolğun göstərən tuş.</p>
+              <div class="product-footer">
                 <span class="price">24.50 AZN</span>
                 <a href="#" class="btn btn-pink btn-sm">Səbətə əlavə et</a>
               </div>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="col-12 col-sm-6 col-lg-4">
-          <div class="card product-card h-100 border-0">
-            <img src="sekil4.webp" class="card-img-top product-img" alt="Maybelline Fit Me Concealer">
-            <div class="card-body d-flex flex-column">
-              <h5 class="card-title">Maybelline Fit Me Concealer</h5>
-              <p class="card-text text-muted">Yüngül formul, qüsurları gizlədən və təbii bitiş təmin edən korrektor.</p>
-              <div class="mt-auto d-flex justify-content-between align-items-center">
+        <article class="product-col">
+          <div class="product-card">
+            <img src="sekil4.webp" class="product-img" alt="Maybelline Fit Me Concealer" />
+            <div class="product-body">
+              <h5>Maybelline Fit Me Concealer</h5>
+              <p>Yüngül formul, qüsurları gizlədən və təbii bitiş təmin edən korrektor.</p>
+              <div class="product-footer">
                 <span class="price">18.90 AZN</span>
                 <a href="#" class="btn btn-pink btn-sm">Səbətə əlavə et</a>
               </div>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="col-12 col-sm-6 col-lg-4">
-          <div class="card product-card h-100 border-0">
-            <img src="poüderrrrr.jpeg" class="card-img-top product-img" alt="MAC Studio Fix Powder">
-            <div class="card-body d-flex flex-column">
-              <h5 class="card-title">MAC Studio Fix Powder Plus</h5>
-              <p class="card-text text-muted">Yağı nəzarətdə saxlayan və hamar görüntü verən yüksək keyfiyyətli pudra.</p>
-              <div class="mt-auto d-flex justify-content-between align-items-center">
+        <article class="product-col">
+          <div class="product-card">
+            <img src="poüderrrrr.jpeg" class="product-img" alt="MAC Studio Fix Powder" />
+            <div class="product-body">
+              <h5>MAC Studio Fix Powder Plus</h5>
+              <p>Yağı nəzarətdə saxlayan və hamar görüntü verən yüksək keyfiyyətli pudra.</p>
+              <div class="product-footer">
                 <span class="price">52.00 AZN</span>
                 <a href="#" class="btn btn-pink btn-sm">Səbətə əlavə et</a>
               </div>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="col-12 col-sm-6 col-lg-4">
-          <div class="card product-card h-100 border-0">
-            <img src="infallible.jpg" class="card-img-top product-img" alt="L'Oréal Infallible Blush">
-            <div class="card-body d-flex flex-column">
-              <h5 class="card-title">L'Oréal Infallible Blush</h5>
-              <p class="card-text text-muted">İpək kimi tekstura, təbii rəng tonu və günboyu qalıcı ənlik.</p>
-              <div class="mt-auto d-flex justify-content-between align-items-center">
+        <article class="product-col">
+          <div class="product-card">
+            <img src="infallible.jpg" class="product-img" alt="L'Oréal Infallible Blush" />
+            <div class="product-body">
+              <h5>L'Oréal Infallible Blush</h5>
+              <p>İpək kimi tekstura, təbii rəng tonu və günboyu qalıcı ənlik.</p>
+              <div class="product-footer">
                 <span class="price">21.70 AZN</span>
                 <a href="#" class="btn btn-pink btn-sm">Səbətə əlavə et</a>
               </div>
             </div>
           </div>
-        </div>
+        </article>
       </div>
-
     </div>
   </section>
 
+  <section id="contact" class="section section-py contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-left">
+          <div class="contact-info-box">
+            <h2 class="section-title mb-3">Bizimlə Əlaqə</h2>
+            <p class="text-muted mb-4">
+              Sualınız və ya sifarişlə bağlı müraciətiniz üçün bizimlə əlaqə saxlayın.
+            </p>
 
-<section id="contact" class="py-5 contact-section">
-  <div class="container">
-    <div class="row g-4 align-items-stretch">
-    
-      <div class="col-lg-5">
-        <div class="contact-info-box h-100 p-4 p-md-5">
-          <h2 class="section-title mb-3">Bizimlə Əlaqə</h2>
-          <p class="text-muted mb-4">
-            Sualınız və ya sifarişlə bağlı müraciətiniz üçün bizimlə əlaqə saxlayın.
-          </p>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon">📞</span>
+                <div>
+                  <strong>Telefon</strong><br />
+                  <a href="tel:+994501234567" class="contact-link">+994 77 544 93 20</a>
+                </div>
+              </li>
 
-          <ul class="list-unstyled contact-list mb-0">
-            <li class="d-flex align-items-start mb-3">
-              <span class="contact-icon me-3">📞</span>
-              <div>
-                <strong>Telefon</strong><br />
-                <a href="tel:+994501234567" class="contact-link">+994 77 544 93 20</a>
-              </div>
-            </li>
+              <li>
+                <span class="contact-icon">📍</span>
+                <div>
+                  <strong>Ünvan</strong><br />
+                  Sumqayit şəhəri, Poçtla üzbəüz, H.Əliyev küçəsi 1A
+                </div>
+              </li>
 
-            <li class="d-flex align-items-start mb-3">
-              <span class="contact-icon me-3">📍</span>
-              <div>
-                <strong>Ünvan</strong><br />
-                Sumqayit şəhəri, Poçtla üzbəüz, H.Əliyev küçəsi 1A
-              </div>
-            </li>
+              <li>
+                <span class="contact-icon">🕒</span>
+                <div>
+                  <strong>İş saatları</strong><br />
+                  Hər gün: 10:00 - 21:00
+                </div>
+              </li>
 
-            <li class="d-flex align-items-start">
-              <span class="contact-icon me-3">🕒</span>
-              <div>
-                <strong>İş saatları</strong><br />
-                Hər gün: 10:00 - 21:00
-              </div>
-
-              <li class="d-flex align-items-start mb-3">
-  <span class="contact-icon insta-icon me-3">📸</span>
-  <div>
-    <strong>Instagram</strong><br />
-    <a href="https://www.instagram.com/asaminaako?igsh=Ynp3ZDJ5YXhhZmRr" target="_blank" class="contact-link">@SeliBeauty</a>
-  </div>
-</li>
-
-            </li>
-          </ul>
+              <li>
+                <span class="contact-icon insta-icon">📸</span>
+                <div>
+                  <strong>Instagram</strong><br />
+                  <a href="https://www.instagram.com/asaminaako?igsh=Ynp3ZDJ5YXhhZmRr" target="_blank" class="contact-link">@SeliBeauty</a>
+                </div>
+              </li>
+            </ul>
+          </div>
         </div>
-      </div>
 
+        <div class="contact-right">
+          <div class="contact-box">
+            <h3 class="mb-3">Mesaj Göndər</h3>
+            <p class="text-muted mb-4">Formu doldurun, ən qısa zamanda geri dönüş edək.</p>
 
-      <div class="col-lg-7">
-        <div class="contact-box h-100 p-4 p-md-5">
-          <h3 class="mb-3">Mesaj Göndər</h3>
-          <p class="text-muted mb-4">Formu doldurun, ən qısa zamanda geri dönüş edək.</p>
+            <form>
+              <div class="form-grid">
+                <div class="field field-half">
+                  <label for="fullname" class="form-label">Ad Soyad</label>
+                  <input type="text" class="form-control" id="fullname" placeholder="Adınızı daxil edin" />
+                </div>
 
-          <form>
-            <div class="row g-3">
-              <div class="col-md-6">
-                <label for="fullname" class="form-label">Ad Soyad</label>
-                <input type="text" class="form-control" id="fullname" placeholder="Adınızı daxil edin" />
+                <div class="field field-half">
+                  <label for="email" class="form-label">E-poçt</label>
+                  <input type="email" class="form-control" id="email" placeholder="example@mail.com" />
+                </div>
+
+                <div class="field field-full">
+                  <label for="message" class="form-label">Mesaj</label>
+                  <textarea class="form-control" id="message" rows="5" placeholder="Mesajınızı yazın..."></textarea>
+                </div>
+
+                <div class="field field-full">
+                  <button type="submit" class="btn btn-pink btn-lg btn-submit">Göndər</button>
+                </div>
               </div>
-              <div class="col-md-6">
-                <label for="email" class="form-label">E-poçt</label>
-                <input type="email" class="form-control" id="email" placeholder="example@mail.com" />
-              </div>
-              <div class="col-12">
-                <label for="message" class="form-label">Mesaj</label>
-                <textarea class="form-control" id="message" rows="5" placeholder="Mesajınızı yazın..."></textarea>
-              </div>
-              <div class="col-12 mt-2">
-                <button type="submit" class="btn btn-pink btn-lg px-4">Göndər</button>
-              </div>
-            </div>
-          </form>
+            </form>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-  <footer id="footer" class="py-4 text-center">
+  <footer id="footer" class="site-footer">
     <div class="container">
-      <p class="mb-0">© 2026 SeliBeauty. Bütün hüquqlar qorunur.</p>
+      <p>© 2026 SeliBeauty. Bütün hüquqlar qorunur.</p>
     </div>
   </footer>
 </body>
